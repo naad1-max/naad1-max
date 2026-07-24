@@ -1,0 +1,1 @@
+I am a **programmer**. I like to program in python. I am interested in programming language development and OS development. I also like watching other people make programming languages. I use AI to check what mistakes I made. If you don't like the fact that I use AI... well, I use AI, you don't--agree-to-disagree. 
